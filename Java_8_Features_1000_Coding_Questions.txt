@@ -1,0 +1,1255 @@
+JAVA 8 FEATURES — 1,000 CODING QUESTIONS
+==============================================================
+Questions only | No answers | No hints | Topic-wise card sheet
+Each topic: Beginner 15 + Intermediate 20 + Advanced 15 = 50
+Total: 20 topics × 50 questions = 1,000 questions
+
+DIFFICULTY GUIDE
+Beginner     : Understand and use the feature in a small program.
+Intermediate : Combine operations and work with collections or objects.
+Advanced     : Solve larger problems with edge cases, design, and testing.
+
+==============================================================
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 01: LAMBDA EXPRESSIONS                             │
+└────────────────────────────────────────────────────────────┘
+Feature focus: lambda expressions
+
+[BEGINNER]
+0001. Create a lambda expression to add two integers.
+0002. Create a lambda expression to check whether a number is even.
+0003. Create a lambda expression to find the larger of two numbers.
+0004. Create a lambda expression to convert a string to uppercase.
+0005. Create a lambda expression to print each element of a list.
+0006. Create a lambda expression to add two integers; accept the required values from the user and display the result.
+0007. Create a lambda expression to check whether a number is even; accept the required values from the user and display the result.
+0008. Create a lambda expression to find the larger of two numbers; accept the required values from the user and display the result.
+0009. Create a lambda expression to convert a string to uppercase; accept the required values from the user and display the result.
+0010. Create a lambda expression to print each element of a list; accept the required values from the user and display the result.
+0011. Create a lambda expression to add two integers; store the sample data in an array and process every element.
+0012. Create a lambda expression to check whether a number is even; store the sample data in an array and process every element.
+0013. Create a lambda expression to find the larger of two numbers; store the sample data in an array and process every element.
+0014. Create a lambda expression to convert a string to uppercase; store the sample data in an array and process every element.
+0015. Create a lambda expression to print each element of a list; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0016. Sort a list of employees by salary using a lambda expression.
+0017. Filter a list of names by a given length using a lambda expression.
+0018. Create a lambda expression that checks whether a string is a palindrome.
+0019. Use a lambda expression to calculate the total price after applying a discount.
+0020. Pass a lambda expression to a method that performs a supplied operation.
+0021. Use a lambda expression to compare two products by rating.
+0022. Create a lambda expression to remove blank strings from a collection.
+0023. Use a lambda expression to find the first number matching a condition.
+0024. Build a calculator whose operations are supplied as lambda expressions.
+0025. Use a lambda expression to group values into positive and negative numbers.
+0026. Sort a list of employees by salary using a lambda expression; create reusable methods so the same operation can be performed on different inputs.
+0027. Filter a list of names by a given length using a lambda expression; create reusable methods so the same operation can be performed on different inputs.
+0028. Create a lambda expression that checks whether a string is a palindrome; create reusable methods so the same operation can be performed on different inputs.
+0029. Use a lambda expression to calculate the total price after applying a discount; create reusable methods so the same operation can be performed on different inputs.
+0030. Pass a lambda expression to a method that performs a supplied operation; create reusable methods so the same operation can be performed on different inputs.
+0031. Use a lambda expression to compare two products by rating; create reusable methods so the same operation can be performed on different inputs.
+0032. Create a lambda expression to remove blank strings from a collection; create reusable methods so the same operation can be performed on different inputs.
+0033. Use a lambda expression to find the first number matching a condition; create reusable methods so the same operation can be performed on different inputs.
+0034. Build a calculator whose operations are supplied as lambda expressions; create reusable methods so the same operation can be performed on different inputs.
+0035. Use a lambda expression to group values into positive and negative numbers; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0036. Design a rule engine that chains multiple lambda-based validation rules.
+0037. Implement a configurable transaction processor using lambda expressions.
+0038. Create a generic method that accepts different lambda-based transformations.
+0039. Compose multiple predicates to validate a complex customer record.
+0040. Build a dynamic sorting system with multiple lambda-based sort criteria.
+0041. Implement a reusable retry operation whose retry condition is supplied as a lambda.
+0042. Create a pipeline that applies a sequence of lambda transformations to objects.
+0043. Design a discount engine that selects and applies rules represented by lambdas.
+0044. Implement a lambda-driven state transition system for an order.
+0045. Build a generic event dispatcher using lambda expressions.
+0046. Design a rule engine that chains multiple lambda-based validation rules; separate the implementation into suitable classes and verify it with multiple test cases.
+0047. Implement a configurable transaction processor using lambda expressions; separate the implementation into suitable classes and verify it with multiple test cases.
+0048. Create a generic method that accepts different lambda-based transformations; separate the implementation into suitable classes and verify it with multiple test cases.
+0049. Compose multiple predicates to validate a complex customer record; separate the implementation into suitable classes and verify it with multiple test cases.
+0050. Build a dynamic sorting system with multiple lambda-based sort criteria; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 02: FUNCTIONAL INTERFACES                          │
+└────────────────────────────────────────────────────────────┘
+Feature focus: functional interfaces
+
+[BEGINNER]
+0051. Create a custom functional interface with one abstract method.
+0052. Implement a functional interface using a lambda expression.
+0053. Create a functional interface that accepts an integer and returns its square.
+0054. Use Runnable as a functional interface to print a message.
+0055. Create a functional interface that checks whether a number is positive.
+0056. Create a custom functional interface with one abstract method; accept the required values from the user and display the result.
+0057. Implement a functional interface using a lambda expression; accept the required values from the user and display the result.
+0058. Create a functional interface that accepts an integer and returns its square; accept the required values from the user and display the result.
+0059. Use Runnable as a functional interface to print a message; accept the required values from the user and display the result.
+0060. Create a functional interface that checks whether a number is positive; accept the required values from the user and display the result.
+0061. Create a custom functional interface with one abstract method; store the sample data in an array and process every element.
+0062. Implement a functional interface using a lambda expression; store the sample data in an array and process every element.
+0063. Create a functional interface that accepts an integer and returns its square; store the sample data in an array and process every element.
+0064. Use Runnable as a functional interface to print a message; store the sample data in an array and process every element.
+0065. Create a functional interface that checks whether a number is positive; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0066. Create a generic functional interface that converts one type into another.
+0067. Use Predicate to validate a list of email-like strings.
+0068. Use Function to convert a list of prices into discounted prices.
+0069. Use Consumer to print formatted details of employee objects.
+0070. Use Supplier to generate a unique reference value.
+0071. Combine two Predicate instances to validate a product.
+0072. Chain Function instances to transform a person's name.
+0073. Use BiFunction to calculate the total for a quantity and unit price.
+0074. Use BiConsumer to update and display a key-value pair.
+0075. Create a custom interface with a default method and one abstract method.
+0076. Create a generic functional interface that converts one type into another; create reusable methods so the same operation can be performed on different inputs.
+0077. Use Predicate to validate a list of email-like strings; create reusable methods so the same operation can be performed on different inputs.
+0078. Use Function to convert a list of prices into discounted prices; create reusable methods so the same operation can be performed on different inputs.
+0079. Use Consumer to print formatted details of employee objects; create reusable methods so the same operation can be performed on different inputs.
+0080. Use Supplier to generate a unique reference value; create reusable methods so the same operation can be performed on different inputs.
+0081. Combine two Predicate instances to validate a product; create reusable methods so the same operation can be performed on different inputs.
+0082. Chain Function instances to transform a person's name; create reusable methods so the same operation can be performed on different inputs.
+0083. Use BiFunction to calculate the total for a quantity and unit price; create reusable methods so the same operation can be performed on different inputs.
+0084. Use BiConsumer to update and display a key-value pair; create reusable methods so the same operation can be performed on different inputs.
+0085. Create a custom interface with a default method and one abstract method; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0086. Design a generic validation framework using Predicate and custom functional interfaces.
+0087. Build a composable data transformation framework using Function.
+0088. Implement a strategy registry that maps operation names to functional objects.
+0089. Create a reusable audit system using Consumer and BiConsumer.
+0090. Design a lazy value provider using Supplier and memoization.
+0091. Build a generic comparator factory using functional interfaces.
+0092. Implement a multi-stage authorization check using composed predicates.
+0093. Create a configurable mapping engine supporting primitive and object types.
+0094. Design a functional workflow that combines Function, Predicate, and Consumer.
+0095. Build a generic event-processing API using custom functional interfaces.
+0096. Design a generic validation framework using Predicate and custom functional interfaces; separate the implementation into suitable classes and verify it with multiple test cases.
+0097. Build a composable data transformation framework using Function; separate the implementation into suitable classes and verify it with multiple test cases.
+0098. Implement a strategy registry that maps operation names to functional objects; separate the implementation into suitable classes and verify it with multiple test cases.
+0099. Create a reusable audit system using Consumer and BiConsumer; separate the implementation into suitable classes and verify it with multiple test cases.
+0100. Design a lazy value provider using Supplier and memoization; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 03: METHOD REFERENCES                              │
+└────────────────────────────────────────────────────────────┘
+Feature focus: method references
+
+[BEGINNER]
+0101. Replace a lambda that prints a value with a method reference.
+0102. Use a static method reference to convert a string into an integer.
+0103. Use an instance method reference to print each name in a list.
+0104. Use a constructor reference to create a new object.
+0105. Sort a list using a method reference to a comparison method.
+0106. Replace a lambda that prints a value with a method reference; accept the required values from the user and display the result.
+0107. Use a static method reference to convert a string into an integer; accept the required values from the user and display the result.
+0108. Use an instance method reference to print each name in a list; accept the required values from the user and display the result.
+0109. Use a constructor reference to create a new object; accept the required values from the user and display the result.
+0110. Sort a list using a method reference to a comparison method; accept the required values from the user and display the result.
+0111. Replace a lambda that prints a value with a method reference; store the sample data in an array and process every element.
+0112. Use a static method reference to convert a string into an integer; store the sample data in an array and process every element.
+0113. Use an instance method reference to print each name in a list; store the sample data in an array and process every element.
+0114. Use a constructor reference to create a new object; store the sample data in an array and process every element.
+0115. Sort a list using a method reference to a comparison method; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0116. Replace suitable lambdas with static method references in a collection program.
+0117. Use an instance method reference to transform a list of names.
+0118. Use a constructor reference to convert strings into custom objects.
+0119. Use an arbitrary-object instance method reference to sort strings case-insensitively.
+0120. Create objects from a list of input records using constructor references.
+0121. Use a method reference with Comparator to sort employees by name.
+0122. Pass a method reference to a custom functional interface.
+0123. Use a bound instance method reference to write messages to a logger.
+0124. Convert a list of numeric strings using a static method reference.
+0125. Refactor a program containing several lambdas into method references where possible.
+0126. Replace suitable lambdas with static method references in a collection program; create reusable methods so the same operation can be performed on different inputs.
+0127. Use an instance method reference to transform a list of names; create reusable methods so the same operation can be performed on different inputs.
+0128. Use a constructor reference to convert strings into custom objects; create reusable methods so the same operation can be performed on different inputs.
+0129. Use an arbitrary-object instance method reference to sort strings case-insensitively; create reusable methods so the same operation can be performed on different inputs.
+0130. Create objects from a list of input records using constructor references; create reusable methods so the same operation can be performed on different inputs.
+0131. Use a method reference with Comparator to sort employees by name; create reusable methods so the same operation can be performed on different inputs.
+0132. Pass a method reference to a custom functional interface; create reusable methods so the same operation can be performed on different inputs.
+0133. Use a bound instance method reference to write messages to a logger; create reusable methods so the same operation can be performed on different inputs.
+0134. Convert a list of numeric strings using a static method reference; create reusable methods so the same operation can be performed on different inputs.
+0135. Refactor a program containing several lambdas into method references where possible; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0136. Build a generic object factory using constructor references and generic functional interfaces.
+0137. Create a method-reference-based command registry for multiple operations.
+0138. Design a transformation pipeline that mixes bound and unbound method references.
+0139. Implement multi-field sorting using method references and Comparator composition.
+0140. Create a callback framework that accepts instance and static method references.
+0141. Build a parser registry using constructor and static method references.
+0142. Refactor a collection-processing application to maximize safe method-reference usage.
+0143. Create a generic adapter that converts method references into reusable strategies.
+0144. Implement a plug-in system where handlers are registered through method references.
+0145. Build a type-safe event listener registry using method references.
+0146. Build a generic object factory using constructor references and generic functional interfaces; separate the implementation into suitable classes and verify it with multiple test cases.
+0147. Create a method-reference-based command registry for multiple operations; separate the implementation into suitable classes and verify it with multiple test cases.
+0148. Design a transformation pipeline that mixes bound and unbound method references; separate the implementation into suitable classes and verify it with multiple test cases.
+0149. Implement multi-field sorting using method references and Comparator composition; separate the implementation into suitable classes and verify it with multiple test cases.
+0150. Create a callback framework that accepts instance and static method references; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 04: STREAM API FUNDAMENTALS                        │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Stream API
+
+[BEGINNER]
+0151. Create a stream from a list of integers and print every element.
+0152. Create a stream from an array of strings and display its elements.
+0153. Use stream count to count the elements in a collection.
+0154. Use forEach to print all names in a list.
+0155. Convert a collection into a stream and check whether it is empty.
+0156. Create a stream from a list of integers and print every element; accept the required values from the user and display the result.
+0157. Create a stream from an array of strings and display its elements; accept the required values from the user and display the result.
+0158. Use stream count to count the elements in a collection; accept the required values from the user and display the result.
+0159. Use forEach to print all names in a list; accept the required values from the user and display the result.
+0160. Convert a collection into a stream and check whether it is empty; accept the required values from the user and display the result.
+0161. Create a stream from a list of integers and print every element; store the sample data in an array and process every element.
+0162. Create a stream from an array of strings and display its elements; store the sample data in an array and process every element.
+0163. Use stream count to count the elements in a collection; store the sample data in an array and process every element.
+0164. Use forEach to print all names in a list; store the sample data in an array and process every element.
+0165. Convert a collection into a stream and check whether it is empty; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0166. Filter all even numbers from a list using a stream.
+0167. Convert a list of names to uppercase using a stream.
+0168. Find the minimum and maximum values in a numeric stream.
+0169. Remove duplicate values from a list using a stream.
+0170. Sort a collection of strings using the Stream API.
+0171. Limit a stream to the first five elements.
+0172. Skip the first three elements of a stream.
+0173. Check whether all employees satisfy a salary condition.
+0174. Find whether any product is out of stock.
+0175. Create a stream from a file's lines and count them.
+0176. Filter all even numbers from a list using a stream; create reusable methods so the same operation can be performed on different inputs.
+0177. Convert a list of names to uppercase using a stream; create reusable methods so the same operation can be performed on different inputs.
+0178. Find the minimum and maximum values in a numeric stream; create reusable methods so the same operation can be performed on different inputs.
+0179. Remove duplicate values from a list using a stream; create reusable methods so the same operation can be performed on different inputs.
+0180. Sort a collection of strings using the Stream API; create reusable methods so the same operation can be performed on different inputs.
+0181. Limit a stream to the first five elements; create reusable methods so the same operation can be performed on different inputs.
+0182. Skip the first three elements of a stream; create reusable methods so the same operation can be performed on different inputs.
+0183. Check whether all employees satisfy a salary condition; create reusable methods so the same operation can be performed on different inputs.
+0184. Find whether any product is out of stock; create reusable methods so the same operation can be performed on different inputs.
+0185. Create a stream from a file's lines and count them; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0186. Process a large transaction collection through a multi-stage stream pipeline.
+0187. Build a stream pipeline that validates, transforms, and summarizes order records.
+0188. Find the second-highest distinct salary without modifying the source collection.
+0189. Create a reusable method that accepts a stream-processing function.
+0190. Analyze sales records to identify the top-performing product category.
+0191. Merge multiple data sources into one stream and produce a unified result.
+0192. Implement a stream-based report with several independent statistics.
+0193. Find duplicate records using stream operations and a custom identity rule.
+0194. Build a pipeline that handles missing and malformed input records safely.
+0195. Compare two collections using stream operations and produce unmatched elements.
+0196. Process a large transaction collection through a multi-stage stream pipeline; separate the implementation into suitable classes and verify it with multiple test cases.
+0197. Build a stream pipeline that validates, transforms, and summarizes order records; separate the implementation into suitable classes and verify it with multiple test cases.
+0198. Find the second-highest distinct salary without modifying the source collection; separate the implementation into suitable classes and verify it with multiple test cases.
+0199. Create a reusable method that accepts a stream-processing function; separate the implementation into suitable classes and verify it with multiple test cases.
+0200. Analyze sales records to identify the top-performing product category; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 05: INTERMEDIATE STREAM OPERATIONS                 │
+└────────────────────────────────────────────────────────────┘
+Feature focus: intermediate stream operations
+
+[BEGINNER]
+0201. Use filter to select numbers greater than a given value.
+0202. Use map to multiply every number in a list by two.
+0203. Use distinct to remove repeated names.
+0204. Use sorted to arrange numbers in ascending order.
+0205. Use peek to inspect elements while processing a stream.
+0206. Use filter to select numbers greater than a given value; accept the required values from the user and display the result.
+0207. Use map to multiply every number in a list by two; accept the required values from the user and display the result.
+0208. Use distinct to remove repeated names; accept the required values from the user and display the result.
+0209. Use sorted to arrange numbers in ascending order; accept the required values from the user and display the result.
+0210. Use peek to inspect elements while processing a stream; accept the required values from the user and display the result.
+0211. Use filter to select numbers greater than a given value; store the sample data in an array and process every element.
+0212. Use map to multiply every number in a list by two; store the sample data in an array and process every element.
+0213. Use distinct to remove repeated names; store the sample data in an array and process every element.
+0214. Use sorted to arrange numbers in ascending order; store the sample data in an array and process every element.
+0215. Use peek to inspect elements while processing a stream; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0216. Use flatMap to flatten a list of lists of integers.
+0217. Extract employee names from a list of employee objects using map.
+0218. Filter orders by status and transform them into order IDs.
+0219. Use map and filter together to process product prices.
+0220. Flatten a list of sentences into individual words.
+0221. Use sorted with a custom comparator for employee records.
+0222. Use distinct to obtain unique values from nested collections.
+0223. Use limit and skip to implement basic pagination.
+0224. Use take-like logic with filter to select values until a condition is met.
+0225. Build a pipeline that normalizes and filters customer names.
+0226. Use flatMap to flatten a list of lists of integers; create reusable methods so the same operation can be performed on different inputs.
+0227. Extract employee names from a list of employee objects using map; create reusable methods so the same operation can be performed on different inputs.
+0228. Filter orders by status and transform them into order IDs; create reusable methods so the same operation can be performed on different inputs.
+0229. Use map and filter together to process product prices; create reusable methods so the same operation can be performed on different inputs.
+0230. Flatten a list of sentences into individual words; create reusable methods so the same operation can be performed on different inputs.
+0231. Use sorted with a custom comparator for employee records; create reusable methods so the same operation can be performed on different inputs.
+0232. Use distinct to obtain unique values from nested collections; create reusable methods so the same operation can be performed on different inputs.
+0233. Use limit and skip to implement basic pagination; create reusable methods so the same operation can be performed on different inputs.
+0234. Use take-like logic with filter to select values until a condition is met; create reusable methods so the same operation can be performed on different inputs.
+0235. Build a pipeline that normalizes and filters customer names; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0236. Flatten a hierarchy of departments and employees into a single stream.
+0237. Transform nested order-line data into a stream of enriched sales records.
+0238. Implement multi-key sorting with null-safe field handling.
+0239. Create a stream pipeline that deduplicates objects by a selected property.
+0240. Process paginated input while preserving stable ordering and uniqueness.
+0241. Combine flatMap with filtering to analyze nested student examination data.
+0242. Build a pipeline that converts raw log lines into structured events.
+0243. Transform a graph-like collection into distinct reachable identifiers.
+0244. Implement a multi-stage normalization pipeline for inconsistent product data.
+0245. Analyze nested financial records without creating intermediate collections.
+0246. Flatten a hierarchy of departments and employees into a single stream; separate the implementation into suitable classes and verify it with multiple test cases.
+0247. Transform nested order-line data into a stream of enriched sales records; separate the implementation into suitable classes and verify it with multiple test cases.
+0248. Implement multi-key sorting with null-safe field handling; separate the implementation into suitable classes and verify it with multiple test cases.
+0249. Create a stream pipeline that deduplicates objects by a selected property; separate the implementation into suitable classes and verify it with multiple test cases.
+0250. Process paginated input while preserving stable ordering and uniqueness; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 06: TERMINAL STREAM OPERATIONS                     │
+└────────────────────────────────────────────────────────────┘
+Feature focus: terminal stream operations
+
+[BEGINNER]
+0251. Use count to count strings in a stream.
+0252. Use forEach to display all elements.
+0253. Use anyMatch to check whether a list contains a negative number.
+0254. Use allMatch to verify that every number is positive.
+0255. Use noneMatch to check that no name is blank.
+0256. Use count to count strings in a stream; accept the required values from the user and display the result.
+0257. Use forEach to display all elements; accept the required values from the user and display the result.
+0258. Use anyMatch to check whether a list contains a negative number; accept the required values from the user and display the result.
+0259. Use allMatch to verify that every number is positive; accept the required values from the user and display the result.
+0260. Use noneMatch to check that no name is blank; accept the required values from the user and display the result.
+0261. Use count to count strings in a stream; store the sample data in an array and process every element.
+0262. Use forEach to display all elements; store the sample data in an array and process every element.
+0263. Use anyMatch to check whether a list contains a negative number; store the sample data in an array and process every element.
+0264. Use allMatch to verify that every number is positive; store the sample data in an array and process every element.
+0265. Use noneMatch to check that no name is blank; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0266. Use reduce to calculate the sum of a list of integers.
+0267. Use reduce to find the product of all numbers in a list.
+0268. Use findFirst to locate the first matching employee.
+0269. Use findAny to retrieve a matching product.
+0270. Use min and max to find the cheapest and costliest products.
+0271. Use toArray to convert a stream into an array.
+0272. Use forEachOrdered to preserve encounter order.
+0273. Use reduce to concatenate a list of strings.
+0274. Use summary statistics to analyze a list of marks.
+0275. Use anyMatch and allMatch to validate a batch of records.
+0276. Use reduce to calculate the sum of a list of integers; create reusable methods so the same operation can be performed on different inputs.
+0277. Use reduce to find the product of all numbers in a list; create reusable methods so the same operation can be performed on different inputs.
+0278. Use findFirst to locate the first matching employee; create reusable methods so the same operation can be performed on different inputs.
+0279. Use findAny to retrieve a matching product; create reusable methods so the same operation can be performed on different inputs.
+0280. Use min and max to find the cheapest and costliest products; create reusable methods so the same operation can be performed on different inputs.
+0281. Use toArray to convert a stream into an array; create reusable methods so the same operation can be performed on different inputs.
+0282. Use forEachOrdered to preserve encounter order; create reusable methods so the same operation can be performed on different inputs.
+0283. Use reduce to concatenate a list of strings; create reusable methods so the same operation can be performed on different inputs.
+0284. Use summary statistics to analyze a list of marks; create reusable methods so the same operation can be performed on different inputs.
+0285. Use anyMatch and allMatch to validate a batch of records; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0286. Design a reduction operation for merging distributed-style order summaries.
+0287. Calculate weighted statistics from employee performance records using reductions.
+0288. Find the top N records while avoiding unnecessary intermediate data structures.
+0289. Implement a custom reduction for combining immutable report objects.
+0290. Compare sequential and parallel reductions for a non-trivial aggregation.
+0291. Build a terminal-operation-based validation report for a large data set.
+0292. Calculate multiple business metrics from one source without consuming it twice incorrectly.
+0293. Implement a robust aggregation that handles empty input and optional results.
+0294. Use a custom collector alternative only where reduction is insufficient, and justify it in code.
+0295. Create a stream-based reconciliation of two large transaction collections.
+0296. Design a reduction operation for merging distributed-style order summaries; separate the implementation into suitable classes and verify it with multiple test cases.
+0297. Calculate weighted statistics from employee performance records using reductions; separate the implementation into suitable classes and verify it with multiple test cases.
+0298. Find the top N records while avoiding unnecessary intermediate data structures; separate the implementation into suitable classes and verify it with multiple test cases.
+0299. Implement a custom reduction for combining immutable report objects; separate the implementation into suitable classes and verify it with multiple test cases.
+0300. Compare sequential and parallel reductions for a non-trivial aggregation; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 07: COLLECTORS                                     │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Collectors
+
+[BEGINNER]
+0301. Collect a stream of names into a List.
+0302. Collect a stream of unique numbers into a Set.
+0303. Join a stream of words into one comma-separated string.
+0304. Use counting to count employees in a collection.
+0305. Use summingInt to calculate the total of a list of quantities.
+0306. Collect a stream of names into a List; accept the required values from the user and display the result.
+0307. Collect a stream of unique numbers into a Set; accept the required values from the user and display the result.
+0308. Join a stream of words into one comma-separated string; accept the required values from the user and display the result.
+0309. Use counting to count employees in a collection; accept the required values from the user and display the result.
+0310. Use summingInt to calculate the total of a list of quantities; accept the required values from the user and display the result.
+0311. Collect a stream of names into a List; store the sample data in an array and process every element.
+0312. Collect a stream of unique numbers into a Set; store the sample data in an array and process every element.
+0313. Join a stream of words into one comma-separated string; store the sample data in an array and process every element.
+0314. Use counting to count employees in a collection; store the sample data in an array and process every element.
+0315. Use summingInt to calculate the total of a list of quantities; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0316. Group employees by department using groupingBy.
+0317. Partition numbers into even and odd groups using partitioningBy.
+0318. Find the average salary using averagingDouble.
+0319. Create a map of employee IDs to employee names using toMap.
+0320. Use maxBy to find the highest-priced product.
+0321. Use collectingAndThen to convert a collected list into an unmodifiable result.
+0322. Group orders by status and count each group.
+0323. Use mapping downstream of groupingBy to collect employee names.
+0324. Use summarizingInt to calculate statistics for student marks.
+0325. Handle duplicate keys while collecting products into a map.
+0326. Group employees by department using groupingBy; create reusable methods so the same operation can be performed on different inputs.
+0327. Partition numbers into even and odd groups using partitioningBy; create reusable methods so the same operation can be performed on different inputs.
+0328. Find the average salary using averagingDouble; create reusable methods so the same operation can be performed on different inputs.
+0329. Create a map of employee IDs to employee names using toMap; create reusable methods so the same operation can be performed on different inputs.
+0330. Use maxBy to find the highest-priced product; create reusable methods so the same operation can be performed on different inputs.
+0331. Use collectingAndThen to convert a collected list into an unmodifiable result; create reusable methods so the same operation can be performed on different inputs.
+0332. Group orders by status and count each group; create reusable methods so the same operation can be performed on different inputs.
+0333. Use mapping downstream of groupingBy to collect employee names; create reusable methods so the same operation can be performed on different inputs.
+0334. Use summarizingInt to calculate statistics for student marks; create reusable methods so the same operation can be performed on different inputs.
+0335. Handle duplicate keys while collecting products into a map; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0336. Create a multi-level grouping report for department, role, and employee data.
+0337. Build a collector that summarizes sales by region and product category.
+0338. Implement a custom Collector for calculating a domain-specific statistic.
+0339. Create a downstream collector that produces sorted, distinct employee names per team.
+0340. Merge duplicate-key records using a domain-specific conflict-resolution rule.
+0341. Build a nested map of customers, orders, and total order values.
+0342. Create a collector that returns the top three items in each category.
+0343. Design a collector that produces an immutable summary object.
+0344. Compare groupingBy and groupingByConcurrent for a large data set.
+0345. Implement a custom collector with supplier, accumulator, combiner, and finisher.
+0346. Create a multi-level grouping report for department, role, and employee data; separate the implementation into suitable classes and verify it with multiple test cases.
+0347. Build a collector that summarizes sales by region and product category; separate the implementation into suitable classes and verify it with multiple test cases.
+0348. Implement a custom Collector for calculating a domain-specific statistic; separate the implementation into suitable classes and verify it with multiple test cases.
+0349. Create a downstream collector that produces sorted, distinct employee names per team; separate the implementation into suitable classes and verify it with multiple test cases.
+0350. Merge duplicate-key records using a domain-specific conflict-resolution rule; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 08: OPTIONAL                                       │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Optional
+
+[BEGINNER]
+0351. Create an Optional containing a non-null string.
+0352. Create an empty Optional and check whether a value is present.
+0353. Use ifPresent to print a value when available.
+0354. Use orElse to provide a default name.
+0355. Use ofNullable to safely wrap a possibly null value.
+0356. Create an Optional containing a non-null string; accept the required values from the user and display the result.
+0357. Create an empty Optional and check whether a value is present; accept the required values from the user and display the result.
+0358. Use ifPresent to print a value when available; accept the required values from the user and display the result.
+0359. Use orElse to provide a default name; accept the required values from the user and display the result.
+0360. Use ofNullable to safely wrap a possibly null value; accept the required values from the user and display the result.
+0361. Create an Optional containing a non-null string; store the sample data in an array and process every element.
+0362. Create an empty Optional and check whether a value is present; store the sample data in an array and process every element.
+0363. Use ifPresent to print a value when available; store the sample data in an array and process every element.
+0364. Use orElse to provide a default name; store the sample data in an array and process every element.
+0365. Use ofNullable to safely wrap a possibly null value; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0366. Use map to transform an Optional employee into an Optional employee name.
+0367. Use flatMap to retrieve a nested optional address.
+0368. Use filter to accept an Optional value only when it meets a condition.
+0369. Use orElseGet to lazily create a default object.
+0370. Use orElseThrow to report a missing required value.
+0371. Chain Optional operations to retrieve a customer's city.
+0372. Convert a nullable lookup result into an Optional.
+0373. Use Optional with a repository-style lookup method.
+0374. Avoid nested null checks when reading a product's category.
+0375. Create a method that returns Optional when a matching record may not exist.
+0376. Use map to transform an Optional employee into an Optional employee name; create reusable methods so the same operation can be performed on different inputs.
+0377. Use flatMap to retrieve a nested optional address; create reusable methods so the same operation can be performed on different inputs.
+0378. Use filter to accept an Optional value only when it meets a condition; create reusable methods so the same operation can be performed on different inputs.
+0379. Use orElseGet to lazily create a default object; create reusable methods so the same operation can be performed on different inputs.
+0380. Use orElseThrow to report a missing required value; create reusable methods so the same operation can be performed on different inputs.
+0381. Chain Optional operations to retrieve a customer's city; create reusable methods so the same operation can be performed on different inputs.
+0382. Convert a nullable lookup result into an Optional; create reusable methods so the same operation can be performed on different inputs.
+0383. Use Optional with a repository-style lookup method; create reusable methods so the same operation can be performed on different inputs.
+0384. Avoid nested null checks when reading a product's category; create reusable methods so the same operation can be performed on different inputs.
+0385. Create a method that returns Optional when a matching record may not exist; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0386. Design a null-safe object lookup across multiple related domain entities.
+0387. Refactor a legacy service to use Optional at appropriate API boundaries.
+0388. Build a configuration resolver with layered fallback values using Optional.
+0389. Compose several optional repository lookups without nested conditionals.
+0390. Create a validation pipeline that distinguishes absent values from invalid values.
+0391. Model an optional shipping address and derive delivery eligibility.
+0392. Design an API that avoids Optional fields and parameters where inappropriate.
+0393. Implement a safe cache lookup with Optional and lazy fallback loading.
+0394. Refactor a deeply nested nullable response structure into a readable Optional chain.
+0395. Create tests for present, empty, and exception-producing Optional flows.
+0396. Design a null-safe object lookup across multiple related domain entities; separate the implementation into suitable classes and verify it with multiple test cases.
+0397. Refactor a legacy service to use Optional at appropriate API boundaries; separate the implementation into suitable classes and verify it with multiple test cases.
+0398. Build a configuration resolver with layered fallback values using Optional; separate the implementation into suitable classes and verify it with multiple test cases.
+0399. Compose several optional repository lookups without nested conditionals; separate the implementation into suitable classes and verify it with multiple test cases.
+0400. Create a validation pipeline that distinguishes absent values from invalid values; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 09: DEFAULT AND STATIC INTERFACE METHODS           │
+└────────────────────────────────────────────────────────────┘
+Feature focus: default and static interface methods
+
+[BEGINNER]
+0401. Create an interface containing one default method.
+0402. Create an interface containing one static method.
+0403. Implement an interface without overriding its default method.
+0404. Call a static interface method without creating an object.
+0405. Override a default method in an implementing class.
+0406. Create an interface containing one default method; accept the required values from the user and display the result.
+0407. Create an interface containing one static method; accept the required values from the user and display the result.
+0408. Implement an interface without overriding its default method; accept the required values from the user and display the result.
+0409. Call a static interface method without creating an object; accept the required values from the user and display the result.
+0410. Override a default method in an implementing class; accept the required values from the user and display the result.
+0411. Create an interface containing one default method; store the sample data in an array and process every element.
+0412. Create an interface containing one static method; store the sample data in an array and process every element.
+0413. Implement an interface without overriding its default method; store the sample data in an array and process every element.
+0414. Call a static interface method without creating an object; store the sample data in an array and process every element.
+0415. Override a default method in an implementing class; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0416. Create two interfaces with different default methods and implement both.
+0417. Resolve a default-method conflict between two interfaces.
+0418. Call a parent interface's default method from an overriding class method.
+0419. Add a static utility method to an interface and use it in a program.
+0420. Create a reusable interface with default validation behavior.
+0421. Demonstrate that static interface methods are not inherited as instance methods.
+0422. Extend an interface and provide a specialized default implementation.
+0423. Design a payment interface with a default receipt-formatting method.
+0424. Create compatible interface extensions using default methods.
+0425. Demonstrate class-method precedence over interface default methods.
+0426. Create two interfaces with different default methods and implement both; create reusable methods so the same operation can be performed on different inputs.
+0427. Resolve a default-method conflict between two interfaces; create reusable methods so the same operation can be performed on different inputs.
+0428. Call a parent interface's default method from an overriding class method; create reusable methods so the same operation can be performed on different inputs.
+0429. Add a static utility method to an interface and use it in a program; create reusable methods so the same operation can be performed on different inputs.
+0430. Create a reusable interface with default validation behavior; create reusable methods so the same operation can be performed on different inputs.
+0431. Demonstrate that static interface methods are not inherited as instance methods; create reusable methods so the same operation can be performed on different inputs.
+0432. Extend an interface and provide a specialized default implementation; create reusable methods so the same operation can be performed on different inputs.
+0433. Design a payment interface with a default receipt-formatting method; create reusable methods so the same operation can be performed on different inputs.
+0434. Create compatible interface extensions using default methods; create reusable methods so the same operation can be performed on different inputs.
+0435. Demonstrate class-method precedence over interface default methods; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0436. Design backward-compatible interface evolution for an existing library.
+0437. Resolve multiple inherited default methods across a three-interface hierarchy.
+0438. Create a plug-in API that adds optional behavior through default methods.
+0439. Refactor duplicated implementation logic into carefully designed default methods.
+0440. Build a hierarchy that demonstrates and resolves the diamond problem.
+0441. Design interface contracts that separate static helpers from instance behavior.
+0442. Create a versioned API simulation while preserving old implementors.
+0443. Implement template-like behavior with default methods and abstract methods.
+0444. Test dispatch rules when superclass methods and interface defaults overlap.
+0445. Design a maintainable interface structure for multiple payment providers.
+0446. Design backward-compatible interface evolution for an existing library; separate the implementation into suitable classes and verify it with multiple test cases.
+0447. Resolve multiple inherited default methods across a three-interface hierarchy; separate the implementation into suitable classes and verify it with multiple test cases.
+0448. Create a plug-in API that adds optional behavior through default methods; separate the implementation into suitable classes and verify it with multiple test cases.
+0449. Refactor duplicated implementation logic into carefully designed default methods; separate the implementation into suitable classes and verify it with multiple test cases.
+0450. Build a hierarchy that demonstrates and resolves the diamond problem; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 10: DATE AND TIME API                              │
+└────────────────────────────────────────────────────────────┘
+Feature focus: java.time Date and Time API
+
+[BEGINNER]
+0451. Display the current date using LocalDate.
+0452. Display the current time using LocalTime.
+0453. Display the current date and time using LocalDateTime.
+0454. Create a LocalDate for a specified day, month, and year.
+0455. Add seven days to a given LocalDate.
+0456. Display the current date using LocalDate; accept the required values from the user and display the result.
+0457. Display the current time using LocalTime; accept the required values from the user and display the result.
+0458. Display the current date and time using LocalDateTime; accept the required values from the user and display the result.
+0459. Create a LocalDate for a specified day, month, and year; accept the required values from the user and display the result.
+0460. Add seven days to a given LocalDate; accept the required values from the user and display the result.
+0461. Display the current date using LocalDate; store the sample data in an array and process every element.
+0462. Display the current time using LocalTime; store the sample data in an array and process every element.
+0463. Display the current date and time using LocalDateTime; store the sample data in an array and process every element.
+0464. Create a LocalDate for a specified day, month, and year; store the sample data in an array and process every element.
+0465. Add seven days to a given LocalDate; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0466. Calculate the number of days between two dates using Period or ChronoUnit.
+0467. Format a LocalDate using DateTimeFormatter.
+0468. Parse a date string into a LocalDate.
+0469. Find the first and last day of a given month.
+0470. Calculate a person's age from a date of birth.
+0471. Convert a LocalDateTime between time zones using ZonedDateTime.
+0472. Find the next Monday after a given date.
+0473. Calculate working days between two dates, excluding weekends.
+0474. Compare two LocalTime values and calculate their duration.
+0475. Create a recurring schedule using date-time operations.
+0476. Calculate the number of days between two dates using Period or ChronoUnit; create reusable methods so the same operation can be performed on different inputs.
+0477. Format a LocalDate using DateTimeFormatter; create reusable methods so the same operation can be performed on different inputs.
+0478. Parse a date string into a LocalDate; create reusable methods so the same operation can be performed on different inputs.
+0479. Find the first and last day of a given month; create reusable methods so the same operation can be performed on different inputs.
+0480. Calculate a person's age from a date of birth; create reusable methods so the same operation can be performed on different inputs.
+0481. Convert a LocalDateTime between time zones using ZonedDateTime; create reusable methods so the same operation can be performed on different inputs.
+0482. Find the next Monday after a given date; create reusable methods so the same operation can be performed on different inputs.
+0483. Calculate working days between two dates, excluding weekends; create reusable methods so the same operation can be performed on different inputs.
+0484. Compare two LocalTime values and calculate their duration; create reusable methods so the same operation can be performed on different inputs.
+0485. Create a recurring schedule using date-time operations; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0486. Build an appointment scheduler that handles time zones and daylight-saving changes.
+0487. Calculate business deadlines across weekends and configurable holidays.
+0488. Create a report that groups transactions by ISO week and calendar month.
+0489. Convert timestamps from multiple zones into a common reporting zone.
+0490. Implement recurring events with monthly and end-of-month edge cases.
+0491. Build an age and eligibility calculator with leap-year handling.
+0492. Create a flight-duration calculator across time zones and date boundaries.
+0493. Design a date-range utility that handles inclusive and exclusive boundaries.
+0494. Implement a calendar conflict detector for overlapping zoned appointments.
+0495. Build a billing-cycle calculator supporting variable month lengths.
+0496. Build an appointment scheduler that handles time zones and daylight-saving changes; separate the implementation into suitable classes and verify it with multiple test cases.
+0497. Calculate business deadlines across weekends and configurable holidays; separate the implementation into suitable classes and verify it with multiple test cases.
+0498. Create a report that groups transactions by ISO week and calendar month; separate the implementation into suitable classes and verify it with multiple test cases.
+0499. Convert timestamps from multiple zones into a common reporting zone; separate the implementation into suitable classes and verify it with multiple test cases.
+0500. Implement recurring events with monthly and end-of-month edge cases; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 11: MAP ENHANCEMENTS                               │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Java 8 Map enhancements
+
+[BEGINNER]
+0501. Use getOrDefault to retrieve a value with a fallback.
+0502. Use putIfAbsent to insert a key only when it is missing.
+0503. Use forEach to print all map entries.
+0504. Use replace to update the value associated with a key.
+0505. Use remove with both key and value to conditionally remove an entry.
+0506. Use getOrDefault to retrieve a value with a fallback; accept the required values from the user and display the result.
+0507. Use putIfAbsent to insert a key only when it is missing; accept the required values from the user and display the result.
+0508. Use forEach to print all map entries; accept the required values from the user and display the result.
+0509. Use replace to update the value associated with a key; accept the required values from the user and display the result.
+0510. Use remove with both key and value to conditionally remove an entry; accept the required values from the user and display the result.
+0511. Use getOrDefault to retrieve a value with a fallback; store the sample data in an array and process every element.
+0512. Use putIfAbsent to insert a key only when it is missing; store the sample data in an array and process every element.
+0513. Use forEach to print all map entries; store the sample data in an array and process every element.
+0514. Use replace to update the value associated with a key; store the sample data in an array and process every element.
+0515. Use remove with both key and value to conditionally remove an entry; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0516. Use computeIfAbsent to create a list for a missing map key.
+0517. Use computeIfPresent to update an existing account balance.
+0518. Use compute to calculate a new value for a key.
+0519. Use merge to combine word frequencies in a map.
+0520. Use replaceAll to transform every map value.
+0521. Group words by their first character using Map operations.
+0522. Build a frequency map from a list of product codes.
+0523. Use merge to combine inventory quantities from two sources.
+0524. Use computeIfAbsent to build a multi-value map.
+0525. Update nested map values safely using compute methods.
+0526. Use computeIfAbsent to create a list for a missing map key; create reusable methods so the same operation can be performed on different inputs.
+0527. Use computeIfPresent to update an existing account balance; create reusable methods so the same operation can be performed on different inputs.
+0528. Use compute to calculate a new value for a key; create reusable methods so the same operation can be performed on different inputs.
+0529. Use merge to combine word frequencies in a map; create reusable methods so the same operation can be performed on different inputs.
+0530. Use replaceAll to transform every map value; create reusable methods so the same operation can be performed on different inputs.
+0531. Group words by their first character using Map operations; create reusable methods so the same operation can be performed on different inputs.
+0532. Build a frequency map from a list of product codes; create reusable methods so the same operation can be performed on different inputs.
+0533. Use merge to combine inventory quantities from two sources; create reusable methods so the same operation can be performed on different inputs.
+0534. Use computeIfAbsent to build a multi-value map; create reusable methods so the same operation can be performed on different inputs.
+0535. Update nested map values safely using compute methods; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0536. Build a cache with computeIfAbsent and a defined expiration policy.
+0537. Merge concurrent-style transaction totals while handling absent keys.
+0538. Create a multi-level index using nested computeIfAbsent calls.
+0539. Implement a word-frequency analyzer with configurable normalization.
+0540. Reconcile two inventory maps using merge and conflict rules.
+0541. Build a graph adjacency map from edge records.
+0542. Implement a map-based grouping engine with custom key extraction.
+0543. Design a safe update process for mutable values stored in a map.
+0544. Create a leaderboard map that updates scores and handles ties.
+0545. Refactor legacy map update logic using Java 8 atomic map methods.
+0546. Build a cache with computeIfAbsent and a defined expiration policy; separate the implementation into suitable classes and verify it with multiple test cases.
+0547. Merge concurrent-style transaction totals while handling absent keys; separate the implementation into suitable classes and verify it with multiple test cases.
+0548. Create a multi-level index using nested computeIfAbsent calls; separate the implementation into suitable classes and verify it with multiple test cases.
+0549. Implement a word-frequency analyzer with configurable normalization; separate the implementation into suitable classes and verify it with multiple test cases.
+0550. Reconcile two inventory maps using merge and conflict rules; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 12: STRINGJOINER                                   │
+└────────────────────────────────────────────────────────────┘
+Feature focus: StringJoiner
+
+[BEGINNER]
+0551. Join three names using StringJoiner.
+0552. Create a StringJoiner with a comma delimiter.
+0553. Add values to a StringJoiner inside a loop.
+0554. Set a prefix and suffix for a StringJoiner.
+0555. Convert a StringJoiner into a String.
+0556. Join three names using StringJoiner; accept the required values from the user and display the result.
+0557. Create a StringJoiner with a comma delimiter; accept the required values from the user and display the result.
+0558. Add values to a StringJoiner inside a loop; accept the required values from the user and display the result.
+0559. Set a prefix and suffix for a StringJoiner; accept the required values from the user and display the result.
+0560. Convert a StringJoiner into a String; accept the required values from the user and display the result.
+0561. Join three names using StringJoiner; store the sample data in an array and process every element.
+0562. Create a StringJoiner with a comma delimiter; store the sample data in an array and process every element.
+0563. Add values to a StringJoiner inside a loop; store the sample data in an array and process every element.
+0564. Set a prefix and suffix for a StringJoiner; store the sample data in an array and process every element.
+0565. Convert a StringJoiner into a String; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0566. Join employee names with a custom delimiter and brackets.
+0567. Use StringJoiner to create a comma-separated list of product codes.
+0568. Use setEmptyValue to define output for an empty joiner.
+0569. Merge two StringJoiner objects with the same delimiter.
+0570. Generate a formatted address from optional address components.
+0571. Build a CSV-like row from a collection of values.
+0572. Create nested StringJoiner output for a table-like structure.
+0573. Use StringJoiner to format a list of roles for each employee.
+0574. Compare StringJoiner with Collectors.joining in a collection program.
+0575. Generate a query parameter string from map entries.
+0576. Join employee names with a custom delimiter and brackets; create reusable methods so the same operation can be performed on different inputs.
+0577. Use StringJoiner to create a comma-separated list of product codes; create reusable methods so the same operation can be performed on different inputs.
+0578. Use setEmptyValue to define output for an empty joiner; create reusable methods so the same operation can be performed on different inputs.
+0579. Merge two StringJoiner objects with the same delimiter; create reusable methods so the same operation can be performed on different inputs.
+0580. Generate a formatted address from optional address components; create reusable methods so the same operation can be performed on different inputs.
+0581. Build a CSV-like row from a collection of values; create reusable methods so the same operation can be performed on different inputs.
+0582. Create nested StringJoiner output for a table-like structure; create reusable methods so the same operation can be performed on different inputs.
+0583. Use StringJoiner to format a list of roles for each employee; create reusable methods so the same operation can be performed on different inputs.
+0584. Compare StringJoiner with Collectors.joining in a collection program; create reusable methods so the same operation can be performed on different inputs.
+0585. Generate a query parameter string from map entries; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0586. Build a hierarchical menu-text generator using nested StringJoiner objects.
+0587. Create a configurable report formatter with delimiters, prefixes, and suffixes.
+0588. Generate a structured multi-line summary from grouped business records.
+0589. Build a CSV export row formatter that handles empty fields consistently.
+0590. Create a nested organization chart text representation.
+0591. Implement a reusable formatting utility that supports empty collections.
+0592. Generate a compact audit trail from multiple event categories.
+0593. Create a configurable path builder from hierarchical components.
+0594. Format grouped validation errors into a single readable message.
+0595. Build a report section generator that merges independently prepared joiners.
+0596. Build a hierarchical menu-text generator using nested StringJoiner objects; separate the implementation into suitable classes and verify it with multiple test cases.
+0597. Create a configurable report formatter with delimiters, prefixes, and suffixes; separate the implementation into suitable classes and verify it with multiple test cases.
+0598. Generate a structured multi-line summary from grouped business records; separate the implementation into suitable classes and verify it with multiple test cases.
+0599. Build a CSV export row formatter that handles empty fields consistently; separate the implementation into suitable classes and verify it with multiple test cases.
+0600. Create a nested organization chart text representation; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 13: BASE64                                         │
+└────────────────────────────────────────────────────────────┘
+Feature focus: java.util.Base64
+
+[BEGINNER]
+0601. Encode a string using the basic Base64 encoder.
+0602. Decode a Base64 string into its original text.
+0603. Encode a byte array using Base64.
+0604. Use the URL-safe Base64 encoder for a sample value.
+0605. Encode text and verify that decoding restores the original value.
+0606. Encode a string using the basic Base64 encoder; accept the required values from the user and display the result.
+0607. Decode a Base64 string into its original text; accept the required values from the user and display the result.
+0608. Encode a byte array using Base64; accept the required values from the user and display the result.
+0609. Use the URL-safe Base64 encoder for a sample value; accept the required values from the user and display the result.
+0610. Encode text and verify that decoding restores the original value; accept the required values from the user and display the result.
+0611. Encode a string using the basic Base64 encoder; store the sample data in an array and process every element.
+0612. Decode a Base64 string into its original text; store the sample data in an array and process every element.
+0613. Encode a byte array using Base64; store the sample data in an array and process every element.
+0614. Use the URL-safe Base64 encoder for a sample value; store the sample data in an array and process every element.
+0615. Encode text and verify that decoding restores the original value; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0616. Read a text file and encode its bytes using Base64.
+0617. Decode Base64 input and write the resulting bytes to a file.
+0618. Encode binary data using the MIME Base64 encoder.
+0619. Compare basic, URL-safe, and MIME Base64 output for the same input.
+0620. Create a utility that validates and decodes Base64 input safely.
+0621. Encode a generated token using the URL-safe encoder without padding.
+0622. Process a large input file in manageable byte-array chunks.
+0623. Create a command-line Base64 encoder and decoder.
+0624. Handle malformed Base64 input and report a useful error.
+0625. Encode and decode UTF-8 text containing non-ASCII characters.
+0626. Read a text file and encode its bytes using Base64; create reusable methods so the same operation can be performed on different inputs.
+0627. Decode Base64 input and write the resulting bytes to a file; create reusable methods so the same operation can be performed on different inputs.
+0628. Encode binary data using the MIME Base64 encoder; create reusable methods so the same operation can be performed on different inputs.
+0629. Compare basic, URL-safe, and MIME Base64 output for the same input; create reusable methods so the same operation can be performed on different inputs.
+0630. Create a utility that validates and decodes Base64 input safely; create reusable methods so the same operation can be performed on different inputs.
+0631. Encode a generated token using the URL-safe encoder without padding; create reusable methods so the same operation can be performed on different inputs.
+0632. Process a large input file in manageable byte-array chunks; create reusable methods so the same operation can be performed on different inputs.
+0633. Create a command-line Base64 encoder and decoder; create reusable methods so the same operation can be performed on different inputs.
+0634. Handle malformed Base64 input and report a useful error; create reusable methods so the same operation can be performed on different inputs.
+0635. Encode and decode UTF-8 text containing non-ASCII characters; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0636. Build a file-transfer utility that encodes and decodes binary payloads.
+0637. Create a Base64 data-URI generator for file content and media type.
+0638. Design a streaming-oriented workflow for processing large encoded files.
+0639. Build a token serialization demo using URL-safe Base64 and structured payloads.
+0640. Implement round-trip verification for arbitrary binary files.
+0641. Create a batch converter that reports invalid records without stopping the batch.
+0642. Compare memory use when encoding whole files versus processing chunks.
+0643. Build a message envelope format with metadata and Base64 content.
+0644. Create robust tests for padding, invalid characters, and empty input.
+0645. Design a command-line tool supporting basic, URL-safe, and MIME modes.
+0646. Build a file-transfer utility that encodes and decodes binary payloads; separate the implementation into suitable classes and verify it with multiple test cases.
+0647. Create a Base64 data-URI generator for file content and media type; separate the implementation into suitable classes and verify it with multiple test cases.
+0648. Design a streaming-oriented workflow for processing large encoded files; separate the implementation into suitable classes and verify it with multiple test cases.
+0649. Build a token serialization demo using URL-safe Base64 and structured payloads; separate the implementation into suitable classes and verify it with multiple test cases.
+0650. Implement round-trip verification for arbitrary binary files; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 14: PARALLEL ARRAY OPERATIONS                      │
+└────────────────────────────────────────────────────────────┘
+Feature focus: parallel array operations
+
+[BEGINNER]
+0651. Sort an integer array using Arrays.parallelSort.
+0652. Sort a string array using Arrays.parallelSort.
+0653. Use Arrays.parallelPrefix to calculate cumulative sums.
+0654. Use Arrays.parallelSetAll to fill an array with generated values.
+0655. Use Arrays.setAll to initialize an array from its index.
+0656. Sort an integer array using Arrays.parallelSort; accept the required values from the user and display the result.
+0657. Sort a string array using Arrays.parallelSort; accept the required values from the user and display the result.
+0658. Use Arrays.parallelPrefix to calculate cumulative sums; accept the required values from the user and display the result.
+0659. Use Arrays.parallelSetAll to fill an array with generated values; accept the required values from the user and display the result.
+0660. Use Arrays.setAll to initialize an array from its index; accept the required values from the user and display the result.
+0661. Sort an integer array using Arrays.parallelSort; store the sample data in an array and process every element.
+0662. Sort a string array using Arrays.parallelSort; store the sample data in an array and process every element.
+0663. Use Arrays.parallelPrefix to calculate cumulative sums; store the sample data in an array and process every element.
+0664. Use Arrays.parallelSetAll to fill an array with generated values; store the sample data in an array and process every element.
+0665. Use Arrays.setAll to initialize an array from its index; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0666. Sort a range of an array using parallelSort.
+0667. Generate an array of squares using parallelSetAll.
+0668. Calculate prefix products using parallelPrefix.
+0669. Use parallelPrefix with a custom associative operation.
+0670. Compare Arrays.sort and Arrays.parallelSort on different array sizes.
+0671. Initialize an array of objects using an index-based generator.
+0672. Calculate cumulative maximum values with parallelPrefix.
+0673. Apply a prefix operation to a range of an array.
+0674. Generate a sequence of formatted identifiers using parallelSetAll.
+0675. Verify that parallelPrefix produces the expected cumulative result.
+0676. Sort a range of an array using parallelSort; create reusable methods so the same operation can be performed on different inputs.
+0677. Generate an array of squares using parallelSetAll; create reusable methods so the same operation can be performed on different inputs.
+0678. Calculate prefix products using parallelPrefix; create reusable methods so the same operation can be performed on different inputs.
+0679. Use parallelPrefix with a custom associative operation; create reusable methods so the same operation can be performed on different inputs.
+0680. Compare Arrays.sort and Arrays.parallelSort on different array sizes; create reusable methods so the same operation can be performed on different inputs.
+0681. Initialize an array of objects using an index-based generator; create reusable methods so the same operation can be performed on different inputs.
+0682. Calculate cumulative maximum values with parallelPrefix; create reusable methods so the same operation can be performed on different inputs.
+0683. Apply a prefix operation to a range of an array; create reusable methods so the same operation can be performed on different inputs.
+0684. Generate a sequence of formatted identifiers using parallelSetAll; create reusable methods so the same operation can be performed on different inputs.
+0685. Verify that parallelPrefix produces the expected cumulative result; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0686. Benchmark sequential and parallel sorting across varied data distributions.
+0687. Use parallelPrefix to calculate cumulative account balances from transactions.
+0688. Build a parallel prefix computation for range-minimum values.
+0689. Generate a large deterministic test array and compare parallel initialization strategies.
+0690. Implement a custom associative prefix operation for structured records.
+0691. Analyze correctness when the prefix operator is associative but not commutative.
+0692. Create a performance report for parallel array operations at different sizes.
+0693. Use parallelPrefix to compute cumulative inventory levels with validation.
+0694. Design a parallel array transformation and verify deterministic output.
+0695. Investigate and demonstrate why a non-associative prefix operator is unsuitable.
+0696. Benchmark sequential and parallel sorting across varied data distributions; separate the implementation into suitable classes and verify it with multiple test cases.
+0697. Use parallelPrefix to calculate cumulative account balances from transactions; separate the implementation into suitable classes and verify it with multiple test cases.
+0698. Build a parallel prefix computation for range-minimum values; separate the implementation into suitable classes and verify it with multiple test cases.
+0699. Generate a large deterministic test array and compare parallel initialization strategies; separate the implementation into suitable classes and verify it with multiple test cases.
+0700. Implement a custom associative prefix operation for structured records; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 15: PARALLEL STREAMS                               │
+└────────────────────────────────────────────────────────────┘
+Feature focus: parallel streams
+
+[BEGINNER]
+0701. Create a parallel stream from a list and print its elements.
+0702. Convert a sequential stream into a parallel stream.
+0703. Check whether a stream is parallel.
+0704. Convert a parallel stream back into a sequential stream.
+0705. Calculate the sum of integers using a parallel stream.
+0706. Create a parallel stream from a list and print its elements; accept the required values from the user and display the result.
+0707. Convert a sequential stream into a parallel stream; accept the required values from the user and display the result.
+0708. Check whether a stream is parallel; accept the required values from the user and display the result.
+0709. Convert a parallel stream back into a sequential stream; accept the required values from the user and display the result.
+0710. Calculate the sum of integers using a parallel stream; accept the required values from the user and display the result.
+0711. Create a parallel stream from a list and print its elements; store the sample data in an array and process every element.
+0712. Convert a sequential stream into a parallel stream; store the sample data in an array and process every element.
+0713. Check whether a stream is parallel; store the sample data in an array and process every element.
+0714. Convert a parallel stream back into a sequential stream; store the sample data in an array and process every element.
+0715. Calculate the sum of integers using a parallel stream; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0716. Filter and count matching records using a parallel stream.
+0717. Sort employee records using a parallel stream.
+0718. Compare sequential and parallel processing times for a large list.
+0719. Use a parallel stream to calculate average product prices.
+0720. Collect parallel-stream results into a list while preserving encounter order.
+0721. Identify unsafe shared-state modification in a parallel stream program.
+0722. Use a parallel stream to process independent file metadata records.
+0723. Compare forEach and forEachOrdered on a parallel stream.
+0724. Use groupingByConcurrent to group a large data set.
+0725. Determine whether a custom reduction is safe for parallel execution.
+0726. Filter and count matching records using a parallel stream; create reusable methods so the same operation can be performed on different inputs.
+0727. Sort employee records using a parallel stream; create reusable methods so the same operation can be performed on different inputs.
+0728. Compare sequential and parallel processing times for a large list; create reusable methods so the same operation can be performed on different inputs.
+0729. Use a parallel stream to calculate average product prices; create reusable methods so the same operation can be performed on different inputs.
+0730. Collect parallel-stream results into a list while preserving encounter order; create reusable methods so the same operation can be performed on different inputs.
+0731. Identify unsafe shared-state modification in a parallel stream program; create reusable methods so the same operation can be performed on different inputs.
+0732. Use a parallel stream to process independent file metadata records; create reusable methods so the same operation can be performed on different inputs.
+0733. Compare forEach and forEachOrdered on a parallel stream; create reusable methods so the same operation can be performed on different inputs.
+0734. Use groupingByConcurrent to group a large data set; create reusable methods so the same operation can be performed on different inputs.
+0735. Determine whether a custom reduction is safe for parallel execution; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0736. Design a benchmark that accounts for warm-up, data size, and common-pool behavior.
+0737. Refactor a stateful parallel-stream pipeline into a safe reduction.
+0738. Analyze ordering requirements in a parallel report-generation pipeline.
+0739. Compare groupingBy and groupingByConcurrent under different workloads.
+0740. Build a parallel data-analysis task with measurable sequential fallback.
+0741. Investigate performance when stream work is CPU-bound versus I/O-bound.
+0742. Create a parallel pipeline that avoids contention and shared mutable state.
+0743. Design tests that verify correctness across sequential and parallel execution.
+0744. Evaluate the effect of splitting quality on a large custom data source.
+0745. Build a report comparing throughput and correctness for several stream strategies.
+0746. Design a benchmark that accounts for warm-up, data size, and common-pool behavior; separate the implementation into suitable classes and verify it with multiple test cases.
+0747. Refactor a stateful parallel-stream pipeline into a safe reduction; separate the implementation into suitable classes and verify it with multiple test cases.
+0748. Analyze ordering requirements in a parallel report-generation pipeline; separate the implementation into suitable classes and verify it with multiple test cases.
+0749. Compare groupingBy and groupingByConcurrent under different workloads; separate the implementation into suitable classes and verify it with multiple test cases.
+0750. Build a parallel data-analysis task with measurable sequential fallback; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 16: COMPLETABLEFUTURE                              │
+└────────────────────────────────────────────────────────────┘
+Feature focus: CompletableFuture
+
+[BEGINNER]
+0751. Create a CompletableFuture that supplies a string result.
+0752. Use thenApply to transform a future result.
+0753. Use thenAccept to consume a future result.
+0754. Use thenRun to execute an action after a future completes.
+0755. Wait for a CompletableFuture to complete.
+0756. Create a CompletableFuture that supplies a string result; accept the required values from the user and display the result.
+0757. Use thenApply to transform a future result; accept the required values from the user and display the result.
+0758. Use thenAccept to consume a future result; accept the required values from the user and display the result.
+0759. Use thenRun to execute an action after a future completes; accept the required values from the user and display the result.
+0760. Wait for a CompletableFuture to complete; accept the required values from the user and display the result.
+0761. Create a CompletableFuture that supplies a string result; store the sample data in an array and process every element.
+0762. Use thenApply to transform a future result; store the sample data in an array and process every element.
+0763. Use thenAccept to consume a future result; store the sample data in an array and process every element.
+0764. Use thenRun to execute an action after a future completes; store the sample data in an array and process every element.
+0765. Wait for a CompletableFuture to complete; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0766. Combine two independent futures using thenCombine.
+0767. Chain asynchronous tasks using thenCompose.
+0768. Handle an exception using exceptionally.
+0769. Use handle to process both successful and failed completion.
+0770. Run two futures and continue when either one completes.
+0771. Wait for all futures using allOf.
+0772. Create a future with a custom executor.
+0773. Apply a timeout-like fallback using Java 8 completion techniques.
+0774. Build an asynchronous user-profile loader from two services.
+0775. Combine inventory and pricing futures to calculate an order total.
+0776. Combine two independent futures using thenCombine; create reusable methods so the same operation can be performed on different inputs.
+0777. Chain asynchronous tasks using thenCompose; create reusable methods so the same operation can be performed on different inputs.
+0778. Handle an exception using exceptionally; create reusable methods so the same operation can be performed on different inputs.
+0779. Use handle to process both successful and failed completion; create reusable methods so the same operation can be performed on different inputs.
+0780. Run two futures and continue when either one completes; create reusable methods so the same operation can be performed on different inputs.
+0781. Wait for all futures using allOf; create reusable methods so the same operation can be performed on different inputs.
+0782. Create a future with a custom executor; create reusable methods so the same operation can be performed on different inputs.
+0783. Apply a timeout-like fallback using Java 8 completion techniques; create reusable methods so the same operation can be performed on different inputs.
+0784. Build an asynchronous user-profile loader from two services; create reusable methods so the same operation can be performed on different inputs.
+0785. Combine inventory and pricing futures to calculate an order total; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0786. Build an asynchronous order workflow with dependent and independent stages.
+0787. Implement resilient service aggregation with fallback values and exception handling.
+0788. Create a fan-out/fan-in process that combines results from many remote-style tasks.
+0789. Design cancellation and failure propagation for a multi-stage future pipeline.
+0790. Build an asynchronous search aggregator with per-source error handling.
+0791. Use a dedicated executor and demonstrate controlled thread-resource management.
+0792. Implement a timeout strategy compatible with Java 8 CompletableFuture APIs.
+0793. Create a workflow that preserves partial results when one task fails.
+0794. Design tests for race conditions and completion-order variations.
+0795. Build an asynchronous report generator that combines several independent data providers.
+0796. Build an asynchronous order workflow with dependent and independent stages; separate the implementation into suitable classes and verify it with multiple test cases.
+0797. Implement resilient service aggregation with fallback values and exception handling; separate the implementation into suitable classes and verify it with multiple test cases.
+0798. Create a fan-out/fan-in process that combines results from many remote-style tasks; separate the implementation into suitable classes and verify it with multiple test cases.
+0799. Design cancellation and failure propagation for a multi-stage future pipeline; separate the implementation into suitable classes and verify it with multiple test cases.
+0800. Build an asynchronous search aggregator with per-source error handling; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 17: CONCURRENCY UTILITIES                          │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Java 8 concurrency utilities
+
+[BEGINNER]
+0801. Create a thread using a lambda expression with Runnable.
+0802. Submit a Callable task to an ExecutorService.
+0803. Use Future to retrieve the result of a submitted task.
+0804. Create a fixed thread pool and submit multiple tasks.
+0805. Shut down an ExecutorService after completing tasks.
+0806. Create a thread using a lambda expression with Runnable; accept the required values from the user and display the result.
+0807. Submit a Callable task to an ExecutorService; accept the required values from the user and display the result.
+0808. Use Future to retrieve the result of a submitted task; accept the required values from the user and display the result.
+0809. Create a fixed thread pool and submit multiple tasks; accept the required values from the user and display the result.
+0810. Shut down an ExecutorService after completing tasks; accept the required values from the user and display the result.
+0811. Create a thread using a lambda expression with Runnable; store the sample data in an array and process every element.
+0812. Submit a Callable task to an ExecutorService; store the sample data in an array and process every element.
+0813. Use Future to retrieve the result of a submitted task; store the sample data in an array and process every element.
+0814. Create a fixed thread pool and submit multiple tasks; store the sample data in an array and process every element.
+0815. Shut down an ExecutorService after completing tasks; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0816. Use CompletableFuture with an ExecutorService for background work.
+0817. Schedule a task using ScheduledExecutorService.
+0818. Use ConcurrentHashMap to count occurrences from multiple tasks.
+0819. Use LongAdder to maintain a frequently updated counter.
+0820. Use CompletableFuture to combine results from worker tasks.
+0821. Process a collection using parallel tasks and collect their results.
+0822. Handle task exceptions returned through Future.
+0823. Use a ForkJoinPool to execute a recursive computation.
+0824. Compare AtomicLong and LongAdder in a multi-threaded counter.
+0825. Implement graceful shutdown with task completion and interruption handling.
+0826. Use CompletableFuture with an ExecutorService for background work; create reusable methods so the same operation can be performed on different inputs.
+0827. Schedule a task using ScheduledExecutorService; create reusable methods so the same operation can be performed on different inputs.
+0828. Use ConcurrentHashMap to count occurrences from multiple tasks; create reusable methods so the same operation can be performed on different inputs.
+0829. Use LongAdder to maintain a frequently updated counter; create reusable methods so the same operation can be performed on different inputs.
+0830. Use CompletableFuture to combine results from worker tasks; create reusable methods so the same operation can be performed on different inputs.
+0831. Process a collection using parallel tasks and collect their results; create reusable methods so the same operation can be performed on different inputs.
+0832. Handle task exceptions returned through Future; create reusable methods so the same operation can be performed on different inputs.
+0833. Use a ForkJoinPool to execute a recursive computation; create reusable methods so the same operation can be performed on different inputs.
+0834. Compare AtomicLong and LongAdder in a multi-threaded counter; create reusable methods so the same operation can be performed on different inputs.
+0835. Implement graceful shutdown with task completion and interruption handling; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0836. Build a concurrent word counter using ConcurrentHashMap and LongAdder.
+0837. Design a bounded task-processing system with controlled executor capacity.
+0838. Implement a recursive divide-and-conquer calculation using ForkJoinPool.
+0839. Create a resilient scheduled job with failure tracking and graceful shutdown.
+0840. Compare executor configurations under different task workloads.
+0841. Build a concurrent cache with atomic update operations.
+0842. Design cancellation-safe coordination among multiple asynchronous tasks.
+0843. Implement a parallel file metadata scanner with bounded concurrency.
+0844. Create a stress test for thread-safe counters and shared data structures.
+0845. Build a task orchestration service that combines ExecutorService and CompletableFuture.
+0846. Build a concurrent word counter using ConcurrentHashMap and LongAdder; separate the implementation into suitable classes and verify it with multiple test cases.
+0847. Design a bounded task-processing system with controlled executor capacity; separate the implementation into suitable classes and verify it with multiple test cases.
+0848. Implement a recursive divide-and-conquer calculation using ForkJoinPool; separate the implementation into suitable classes and verify it with multiple test cases.
+0849. Create a resilient scheduled job with failure tracking and graceful shutdown; separate the implementation into suitable classes and verify it with multiple test cases.
+0850. Compare executor configurations under different task workloads; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 18: SPLITERATOR                                    │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Spliterator
+
+[BEGINNER]
+0851. Create a Spliterator from a list.
+0852. Use tryAdvance to process one element at a time.
+0853. Use forEachRemaining to process all remaining elements.
+0854. Display the estimated size of a Spliterator.
+0855. Check the characteristics of a list's Spliterator.
+0856. Create a Spliterator from a list; accept the required values from the user and display the result.
+0857. Use tryAdvance to process one element at a time; accept the required values from the user and display the result.
+0858. Use forEachRemaining to process all remaining elements; accept the required values from the user and display the result.
+0859. Display the estimated size of a Spliterator; accept the required values from the user and display the result.
+0860. Check the characteristics of a list's Spliterator; accept the required values from the user and display the result.
+0861. Create a Spliterator from a list; store the sample data in an array and process every element.
+0862. Use tryAdvance to process one element at a time; store the sample data in an array and process every element.
+0863. Use forEachRemaining to process all remaining elements; store the sample data in an array and process every element.
+0864. Display the estimated size of a Spliterator; store the sample data in an array and process every element.
+0865. Check the characteristics of a list's Spliterator; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0866. Use trySplit to divide a list's Spliterator into two parts.
+0867. Process both halves returned by trySplit.
+0868. Create a custom Spliterator for a range of integers.
+0869. Implement a Spliterator that skips blank strings.
+0870. Use a Spliterator to traverse a collection without an iterator.
+0871. Report ORDERED, SIZED, and SUBSIZED characteristics where appropriate.
+0872. Build a Spliterator over a sequence of generated values.
+0873. Use a custom Spliterator as the source of a stream.
+0874. Compare splitting behavior for ArrayList and LinkedList.
+0875. Track estimated size while consuming a custom Spliterator.
+0876. Use trySplit to divide a list's Spliterator into two parts; create reusable methods so the same operation can be performed on different inputs.
+0877. Process both halves returned by trySplit; create reusable methods so the same operation can be performed on different inputs.
+0878. Create a custom Spliterator for a range of integers; create reusable methods so the same operation can be performed on different inputs.
+0879. Implement a Spliterator that skips blank strings; create reusable methods so the same operation can be performed on different inputs.
+0880. Use a Spliterator to traverse a collection without an iterator; create reusable methods so the same operation can be performed on different inputs.
+0881. Report ORDERED, SIZED, and SUBSIZED characteristics where appropriate; create reusable methods so the same operation can be performed on different inputs.
+0882. Build a Spliterator over a sequence of generated values; create reusable methods so the same operation can be performed on different inputs.
+0883. Use a custom Spliterator as the source of a stream; create reusable methods so the same operation can be performed on different inputs.
+0884. Compare splitting behavior for ArrayList and LinkedList; create reusable methods so the same operation can be performed on different inputs.
+0885. Track estimated size while consuming a custom Spliterator; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0886. Implement a balanced Spliterator for a large indexed data source.
+0887. Create a custom Spliterator over a hierarchical data structure.
+0888. Design a Spliterator that reads fixed-size batches from a domain-specific source.
+0889. Implement correct characteristics and estimateSize behavior for a custom Spliterator.
+0890. Build a parallel stream source using a recursively splitting Spliterator.
+0891. Benchmark custom splitting strategies against standard collection sources.
+0892. Create a Spliterator that tokenizes a character sequence without losing boundaries.
+0893. Design a Spliterator for a range with inclusive and exclusive endpoints.
+0894. Test split coverage to prove that no elements are lost or duplicated.
+0895. Implement a custom Spliterator that supports efficient parallel processing of records.
+0896. Implement a balanced Spliterator for a large indexed data source; separate the implementation into suitable classes and verify it with multiple test cases.
+0897. Create a custom Spliterator over a hierarchical data structure; separate the implementation into suitable classes and verify it with multiple test cases.
+0898. Design a Spliterator that reads fixed-size batches from a domain-specific source; separate the implementation into suitable classes and verify it with multiple test cases.
+0899. Implement correct characteristics and estimateSize behavior for a custom Spliterator; separate the implementation into suitable classes and verify it with multiple test cases.
+0900. Build a parallel stream source using a recursively splitting Spliterator; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 19: NASHORN JAVASCRIPT ENGINE                      │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Nashorn JavaScript engine
+
+[BEGINNER]
+0901. Obtain a JavaScript ScriptEngine using ScriptEngineManager.
+0902. Execute a simple JavaScript expression from a Java program.
+0903. Evaluate a JavaScript statement and display its result.
+0904. Pass a Java variable into a JavaScript script.
+0905. Invoke a JavaScript function from Java using Invocable.
+0906. Obtain a JavaScript ScriptEngine using ScriptEngineManager; accept the required values from the user and display the result.
+0907. Execute a simple JavaScript expression from a Java program; accept the required values from the user and display the result.
+0908. Evaluate a JavaScript statement and display its result; accept the required values from the user and display the result.
+0909. Pass a Java variable into a JavaScript script; accept the required values from the user and display the result.
+0910. Invoke a JavaScript function from Java using Invocable; accept the required values from the user and display the result.
+0911. Obtain a JavaScript ScriptEngine using ScriptEngineManager; store the sample data in an array and process every element.
+0912. Execute a simple JavaScript expression from a Java program; store the sample data in an array and process every element.
+0913. Evaluate a JavaScript statement and display its result; store the sample data in an array and process every element.
+0914. Pass a Java variable into a JavaScript script; store the sample data in an array and process every element.
+0915. Invoke a JavaScript function from Java using Invocable; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0916. Load JavaScript source from a file and execute it from Java.
+0917. Pass a Java object to a JavaScript function and read a result.
+0918. Handle script evaluation errors in a Java application.
+0919. Create a JavaScript function and invoke it repeatedly from Java.
+0920. Use JavaScript to calculate a value and return it to Java.
+0921. Expose a Java method to a script and call it from JavaScript.
+0922. Build a small rule evaluator using scripts loaded at runtime.
+0923. Use ScriptEngine bindings to share values with a script.
+0924. Evaluate multiple scripts while managing engine state.
+0925. Create a Java application that selects a script by a supplied rule name.
+0926. Load JavaScript source from a file and execute it from Java; create reusable methods so the same operation can be performed on different inputs.
+0927. Pass a Java object to a JavaScript function and read a result; create reusable methods so the same operation can be performed on different inputs.
+0928. Handle script evaluation errors in a Java application; create reusable methods so the same operation can be performed on different inputs.
+0929. Create a JavaScript function and invoke it repeatedly from Java; create reusable methods so the same operation can be performed on different inputs.
+0930. Use JavaScript to calculate a value and return it to Java; create reusable methods so the same operation can be performed on different inputs.
+0931. Expose a Java method to a script and call it from JavaScript; create reusable methods so the same operation can be performed on different inputs.
+0932. Build a small rule evaluator using scripts loaded at runtime; create reusable methods so the same operation can be performed on different inputs.
+0933. Use ScriptEngine bindings to share values with a script; create reusable methods so the same operation can be performed on different inputs.
+0934. Evaluate multiple scripts while managing engine state; create reusable methods so the same operation can be performed on different inputs.
+0935. Create a Java application that selects a script by a supplied rule name; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0936. Build a configurable rule engine that executes trusted scripts against Java domain objects.
+0937. Design script isolation boundaries and document the risks of executing untrusted scripts.
+0938. Create a Java-hosted scripting module with structured input and output contracts.
+0939. Implement versioned script loading with validation and error reporting.
+0940. Build a plug-in prototype where scripts implement named business rules.
+0941. Create tests for Java-to-script type conversion and edge cases.
+0942. Design a script execution service with controlled bindings and lifecycle management.
+0943. Compare script invocation strategies for repeated execution workloads.
+0944. Build a Java application that combines script results with stream-based processing.
+0945. Create a migration note and compatibility test suite for a Nashorn-based application.
+0946. Build a configurable rule engine that executes trusted scripts against Java domain objects; separate the implementation into suitable classes and verify it with multiple test cases.
+0947. Design script isolation boundaries and document the risks of executing untrusted scripts; separate the implementation into suitable classes and verify it with multiple test cases.
+0948. Create a Java-hosted scripting module with structured input and output contracts; separate the implementation into suitable classes and verify it with multiple test cases.
+0949. Implement versioned script loading with validation and error reporting; separate the implementation into suitable classes and verify it with multiple test cases.
+0950. Build a plug-in prototype where scripts implement named business rules; separate the implementation into suitable classes and verify it with multiple test cases.
+
+
+┌────────────────────────────────────────────────────────────┐
+│ TOPIC 20: REPEATING AND TYPE ANNOTATIONS                 │
+└────────────────────────────────────────────────────────────┘
+Feature focus: Java 8 annotation enhancements
+
+[BEGINNER]
+0951. Create a simple custom annotation.
+0952. Apply a custom annotation to a class.
+0953. Apply a custom annotation to a method.
+0954. Read a runtime annotation using reflection.
+0955. Define an annotation with a String element.
+0956. Create a simple custom annotation; accept the required values from the user and display the result.
+0957. Apply a custom annotation to a class; accept the required values from the user and display the result.
+0958. Apply a custom annotation to a method; accept the required values from the user and display the result.
+0959. Read a runtime annotation using reflection; accept the required values from the user and display the result.
+0960. Define an annotation with a String element; accept the required values from the user and display the result.
+0961. Create a simple custom annotation; store the sample data in an array and process every element.
+0962. Apply a custom annotation to a class; store the sample data in an array and process every element.
+0963. Apply a custom annotation to a method; store the sample data in an array and process every element.
+0964. Read a runtime annotation using reflection; store the sample data in an array and process every element.
+0965. Define an annotation with a String element; store the sample data in an array and process every element.
+
+[INTERMEDIATE]
+0966. Create a repeatable annotation using Repeatable.
+0967. Apply the same repeatable annotation multiple times to a method.
+0968. Read repeated annotations through reflection.
+0969. Create a TYPE_USE annotation and apply it to a generic type.
+0970. Annotate a method parameter with a type annotation.
+0971. Create an annotation with runtime retention and inspect it.
+0972. Read annotation values from fields using reflection.
+0973. Create a validator that checks annotated fields.
+0974. Use an annotation on a type-cast expression.
+0975. Build a small metadata report from class and method annotations.
+0976. Create a repeatable annotation using Repeatable; create reusable methods so the same operation can be performed on different inputs.
+0977. Apply the same repeatable annotation multiple times to a method; create reusable methods so the same operation can be performed on different inputs.
+0978. Read repeated annotations through reflection; create reusable methods so the same operation can be performed on different inputs.
+0979. Create a TYPE_USE annotation and apply it to a generic type; create reusable methods so the same operation can be performed on different inputs.
+0980. Annotate a method parameter with a type annotation; create reusable methods so the same operation can be performed on different inputs.
+0981. Create an annotation with runtime retention and inspect it; create reusable methods so the same operation can be performed on different inputs.
+0982. Read annotation values from fields using reflection; create reusable methods so the same operation can be performed on different inputs.
+0983. Create a validator that checks annotated fields; create reusable methods so the same operation can be performed on different inputs.
+0984. Use an annotation on a type-cast expression; create reusable methods so the same operation can be performed on different inputs.
+0985. Build a small metadata report from class and method annotations; create reusable methods so the same operation can be performed on different inputs.
+
+[ADVANCED]
+0986. Build a reflection-based validation framework using type-use annotations.
+0987. Create a repeatable annotation system for multiple authorization rules.
+0988. Design an annotation processor-style metadata scanner using reflection.
+0989. Validate nested generic declarations using runtime-visible type annotations.
+0990. Build a configurable test-case registry using repeatable annotations.
+0991. Create a field-mapping framework driven by custom annotations.
+0992. Design annotation inheritance and lookup rules for a class hierarchy.
+0993. Build a lightweight dependency metadata scanner using annotations.
+0994. Create tests for annotation retention, targets, and repeated declarations.
+0995. Implement a reusable annotation-driven validation report for domain objects.
+0996. Build a reflection-based validation framework using type-use annotations; separate the implementation into suitable classes and verify it with multiple test cases.
+0997. Create a repeatable annotation system for multiple authorization rules; separate the implementation into suitable classes and verify it with multiple test cases.
+0998. Design an annotation processor-style metadata scanner using reflection; separate the implementation into suitable classes and verify it with multiple test cases.
+0999. Validate nested generic declarations using runtime-visible type annotations; separate the implementation into suitable classes and verify it with multiple test cases.
+1000. Build a configurable test-case registry using repeatable annotations; separate the implementation into suitable classes and verify it with multiple test cases.
+
+==============================================================
+END OF QUESTION SHEET — 1000 QUESTIONS
+No solutions or answers are included.
